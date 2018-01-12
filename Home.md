@@ -13,35 +13,34 @@ Sensor感應到的資訊要呈現則需要一個視窗
 
 
 * 開發工具、技術
-硬體方面：
+硬體方面：  
 我們使用的開發板是webduino，
 webduino的優點是可以因為web的開發模式簡單達成跨平台的需求，
 亦可以因為網路連線而能遙控操作，
 缺點則是也受限於網路連線，若無網路則無法運作。
 
-軟體方面：
+軟體方面：  
 編寫html配合採用firebase來達成聊天室讀取輸入的需求
 再把聊天室設計成能接收sensor數據並觸發提醒、
 並透過問答的互動讓使用者來開關電器的智慧家居小幫手。
 程式的部分已經放在github的lib裡面
 
-這邊補充說明webduino的使用 :
+這邊補充說明webduino的使用 :  
 a.組合Arduino UNO 與 Webduino fly
- ->成為「Webduino UNO 開發板」。
+ ->成為「Webduino UNO 開發板」。  
 b.將 Webduino Fly 切換為設定模式
- ->將開關扳動至 STA 模式，就可以開始進行初始化設定。
+ ->將開關扳動至 STA 模式，就可以開始進行初始化設定。  
 c.使用 Wi-Fi 搜尋 Webduino Fly
- ->打開 Wi-Fi 搜尋對應的 Webduino 開發板 SSID 名稱，點選之後輸入密碼，即可讓電腦或行動裝置與 Webduino 開發板連線，開發板的 SSID 與密碼會貼在「裝置說明書」或開發板上，通常為「wa」開頭。
-
+ ->打開 Wi-Fi 搜尋對應的 Webduino 開發板 SSID 名稱，點選之後輸入密碼，即可讓電腦或行動裝置與 Webduino 開發板連線，開發板的 SSID 與密碼會貼在「裝置說明書」或開發板上，通常為「wa」開頭。  
 d.連線 Webduino Fly 進行設定
  ->網址列輸入「http://192.168.4.1」
- 即可打開 Webduino 開發板的設定頁面，在設定頁面輸入家裡、公司場所或行動裝置分享的網路基地台 SSID 與 PASSWORD。
+ 即可打開 Webduino 開發板的設定頁面，在設定頁面輸入家裡、公司場所或行動裝置分享的網路基地台 SSID 與 PASSWORD。  
 e.重啟 Webduino Fly
- ->輸入完 SSID 與 PASSWORD 之後，點選送出，若出現「OK」的字樣，表示 Webduino 開發板已經初始化成功，並且可以和家裡、公司場所或行動裝置分享的網路基地台連線 
+ ->輸入完 SSID 與 PASSWORD 之後，點選送出，若出現「OK」的字樣，表示 Webduino 開發板已經初始化成功，並且可以和家裡、公司場所或行動裝置分享的網路基地台連線   
 f.確認連線是否成功
  ->Webduino 開發板重啟後，便可將電腦或行動裝置切回正常的網路連線，並連結 https://webduino.io/device.html
 輸入對應的 device 名稱確認是否連線成功，如果連線成功則會出現 OK 的顯示，連線成功後即可開始玩轉 Webduino。
-如果是使用 Webduino Fly 還有一個更簡單的判斷方式，在板子上有一個紅色的小 LED 燈，正在連線的時候紅色 LED 會發亮，連線成功後就會熄滅，若 LED 燈持續閃爍，表示沒有連線成功，這時請重啟 Webduino 開發板，或返回步驟 2 重新初始化設定。
+如果是使用 Webduino Fly 還有一個更簡單的判斷方式，在板子上有一個紅色的小 LED 燈，正在連線的時候紅色 LED 會發亮，連線成功後就會熄滅，若 LED 燈持續閃爍，表示沒有連線成功，這時請重啟 Webduino 開發板，或返回步驟 2 重新初始化設定。  
 g.Webduino Fly 已經可以連線網路基地台
 
 
